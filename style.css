@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navber{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: orange;
+    padding: 15px;
+}
+
+.nav-links li{
+    list-style: none;
+    display: inline;
+    margin-left: 20px;
+}
+
+.nav-links li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.navber h2{
+    color: white;
+}
+
+.nav-links li a:hover{
+color: Black;
+}
+
+.hero-section img{
+    width: 900px;
+    height: 600px;
+}
+
+.hero-section{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    margin-left: 50px;
+    margin-right: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.hero-section .hero-body{
+    margin-top: 150px;
+    margin-left: 100px;
+}
+
+.hero-section .hero-body h3{
+    font-size: 100px;
+    text-transform:capitalize;
+}
+
+.hero-section .hero-body p{
+    width: 80%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.hero-section .hero-body button{
+    background-color: orange;
+    border: none;
+    padding: 8px;
+}
+
+.hero-section a{
+    text-decoration: none;
+    color:white;
+}
+
+.cophild-about-header h2{
+    text-align: center;
+    margin-top: 40px;
+    background-color: orange;
+}
+
+.cophild-about-content{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px 50px 40px 50px;
+}
+
+.cophild-about-content div{
+    background-color: rgb(241, 180, 66);
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.cophild-about-content div h3{
+    letter-spacing: 4px;
+}
+
+.cophild-about-content div p{
+    line-height: 1.4;
+    padding-top: 13px;
+    padding-bottom: 25px;
+}
+
+.cophild-about-content div a{
+    text-decoration: none;
+    background-color: white;
+    padding: 8px 15px;
+    border-radius: 10px;
+    color: black;
+        
+}
+
+.cophild-about-content div a:hover{
+    color: rgb(245, 204, 128);
+    background-color: brown;
+}
+
+.contact-form{
+    display: flex;
+    justify-content: space-around;
+}
+
+.contact-class h3{
+    margin-top: 100px;
+    margin-left: 200px;
+}
+
+.contact-form form{
+    margin-top: 2rem;
+}
+
+.contact-form form div{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.contact-form input{
+    /* width: 100%; */
+    height: 6vh;
+    border-radius: 8px;
+    padding-right: 40%;
+}
+
+.contact-form input::placeholder{
+    padding-left: 10px;
+    color: brown;
+}
+
+.contact-form textarea{
+    width: 180%;
+    height: 20vh;
+    resize: none;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+.contact-form button{
+    background-color: brown;
+    padding: 15px 50px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+
+.footer{
+    display: flex;
+    justify-content: space-around;
+    line-height: 40px;
+    margin-top: 50px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    background-color: rgb(235, 154, 4);
+    color: white;
+}
+
+.footer li{
+    list-style: none;   
+}
+
+
+.footer li a{
+    text-decoration: none;
+    color: white;
+}
+
+.footer li a:hover{
+    background-color: brown;
+}
+
+
+/* media query */
+
+@media only screen and (max-width:850px){
+    .navber .nav-links{
+        display: none;
+    }
+
+    .navber{
+        background-color: tomato;
+    }
+
+    .hero-section{
+        flex-direction: column-reverse;
+        margin: 0;
+    }
+
+    .hero-section img{
+        width: 100%;
+        height: 50vh;
+    }
+
+    .hero-section .hero-body{
+        margin-top: 10px;
+        margin-left: 10px;
+        font-size: 10px;
+    }
+
+    .hero-section .hero-body h3{
+        color: tomato;
+        font-size: 30px;
+    }
+
+    .hero-section .hero-body p{
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .hero-section .hero-body button{
+        background-color: tomato;
+        border-radius: 10px;
+    }
+
+    .cophild-about-content{
+        flex-direction:column;
+    }
+
+    .contact-class h3{
+        margin-left: 30px;
+    }
+    .contact-form img{
+        width: 90%;
+        margin-top: 20px;
+        margin-right: 50px;
+    }
+
+    .contact-form{
+        flex-direction: column-reverse;
+        margin-left: 2rem;
+    }
+
+    .contact-form div{
+        flex-direction: column;
+    }
+
+    .contact-form input{
+        width: 95%;
+    }
+
+    .contact-form textarea{
+        width: 95%;
+    }
+
+    .footer{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer ul h3{
+        text-decoration: underline;
+        text-decoration-color: brown;
+        text-decoration-thickness: 7px;
+    }
+
+    
+
+
+
+
+
+    
+}
